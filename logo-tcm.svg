@@ -24,7 +24,7 @@
      id="layer1">
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:18.1281px;line-height:1.25;font-family:sans-serif;fill:#6827a6;fill-opacity:1;stroke:none;stroke-width:0.283251"
+       style="font-style:normal;font-weight:normal;font-size:18.1281px;line-height:1.25;font-family:sans-serif;fill:#383d59;fill-opacity:1;stroke:none;stroke-width:0.283251"
        x="11.716152"
        y="24.839121"
        id="text20"><tspan
@@ -32,7 +32,7 @@
          id="tspan18"
          x="11.716152"
          y="24.839121"
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:18.1281px;font-family:'Fira Code',monospace;-inkscape-font-specification:'Fira Code Bold';fill:#6827a6;fill-opacity:1;stroke-width:0.283251">TCM</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:18.1281px;font-family:'Fira Code',monospace;-inkscape-font-specification:'Fira Code Bold';fill:#383d59;fill-opacity:1;stroke-width:0.283251">TCM</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:10.5833px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
@@ -55,7 +55,7 @@
          id="tspan849"
          x="-0.93060338"
          y="20.873974"
-         style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:17.7564px;font-family:'Fira Code',monospace;-inkscape-font-specification:'Fira Code Light';word-spacing:0px;fill:#8527a6;fill-opacity:1;stroke-width:0.332931">{{</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:17.7564px;font-family:'Fira Code',monospace;-inkscape-font-specification:'Fira Code Light';word-spacing:0px;fill:#b84c65;fill-opacity:1;stroke-width:0.332931">{{</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:13.3172px;line-height:1.25;font-family:sans-serif;letter-spacing:-4.99397px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.332931"
@@ -67,6 +67,6 @@
          id="tspan849-5"
          x="-68.248589"
          y="23.169336"
-         style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:17.7564px;font-family:'Fira Code',monospace;-inkscape-font-specification:'Fira Code Light';word-spacing:0px;fill:#8527a6;fill-opacity:1;stroke-width:0.332931">{{</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:17.7564px;font-family:'Fira Code',monospace;-inkscape-font-specification:'Fira Code Light';word-spacing:0px;fill:#b84c65;fill-opacity:1;stroke-width:0.332931">{{</tspan></text>
   </g>
 </svg>
