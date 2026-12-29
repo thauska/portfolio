@@ -205,3 +205,6 @@ footer{background:#292d42}
 .skill-tile{min-height:91px}
 @media(max-width:950px){.hero{padding:44px 0 55px}.hero-inner{gap:28px}.hero-copy{padding:22px 18px}.hero-photo{padding-right:12px}.hero-photo .award{padding:9px 11px;right:0}}
 @media(max-width:670px){.hero{padding:32px 0 44px}.hero-inner{display:flex;flex-direction:column;align-items:stretch;gap:28px}.hero-copy{padding:20px 16px}.hero h1{font-size:clamp(1.8rem,8vw,2.65rem)}.hero-photo{width:90%;max-width:360px;margin:auto;padding:0 14px 12px 0}.photo-panel{border-radius:100px 100px 13px 13px;box-shadow:10px 10px 0 #69688c}.photo-caption{padding:14px 16px}.hero-photo .award{top:22px;right:-2px;font-size:.76rem}.skill-group .skill-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.skills-groups{gap:20px}}
+
+/* Mobile: portrait before the introductory text. */
+@media(max-width:670px){.hero-photo{order:-1}}
