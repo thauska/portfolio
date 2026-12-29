@@ -4,6 +4,8 @@ Personal portfolio of Thayana Corrêa Mamoré, a software engineer, project coor
 
 **[Visit my portfolio →](https://thauska.github.io/portfolio/)**
 
+[Follow me on Instagram](https://instagram.com/thayanacmamore.dev)
+
 ---
 
 Site pessoal em português, responsivo e acessível, com projetos selecionados e evidências públicas, incluindo autoria, coautoria e contribuições.
