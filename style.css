@@ -208,3 +208,11 @@ footer{background:#292d42}
 
 /* Mobile: portrait before the introductory text. */
 @media(max-width:670px){.hero-photo{order:-1}}
+
+/* Holographic card and creator acknowledgement — contact section */
+.holo-contact{grid-column:1/-1;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:24px;margin-top:6px;padding:clamp(18px,3vw,30px);border:1px solid #e1dfed99;border-radius:var(--radius);background:linear-gradient(125deg,#383D59,#4b496a 72%,#58607b);box-shadow:0 8px 20px #292d4233}
+.holo-copy h3{font-size:clamp(1.1rem,2vw,1.4rem);color:#fff;margin:0 0 8px}
+.holo-copy p{margin:0;color:#f2f1f7;font-size:.86rem;line-height:1.65}
+.holo-links{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:flex-start}
+.holo-links .btn{font-size:.8rem;text-align:center}
+@media(max-width:670px){.holo-contact{display:block;margin-top:26px}.holo-links{margin-top:17px}.holo-links .btn{width:100%}}
