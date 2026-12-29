@@ -30,7 +30,7 @@ Abra `index.html` no navegador ou execute `python3 -m http.server 8000` neste di
 - `assets/legacy-background.jpg`: imagem de fundo de programação recuperada do site anterior.
 - `logo-tcm.svg`: versão vetorial da marca TCM.
 
-Identidade visual baseada no tema original do site `thayanacmamore.dev`: Fira Code, `#383D59`, `#B84C65`, `#69688C` e retrato circular. O domínio personalizado poderá ser reativado nas configurações do Pages; durante a validação, o endereço acima é o principal.
+Identidade visual baseada no tema original do site `thayanacmamore.dev`: Fira Code, `#383D59`, `#B84C65`, `#69688C` e cartão de retrato em arco. O endereço principal é o GitHub Pages.
 
 Sem dependências de build. As fotos são carregadas de fontes públicas do GitHub; podem ser substituídas por imagens autorizadas locais.
 Os projetos e créditos foram selecionados com base em registros públicos de repositórios, pull requests, eventos e publicações. Revise a apresentação pessoal e a seleção de projetos antes de divulgar.

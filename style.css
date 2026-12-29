@@ -181,3 +181,27 @@ footer{background:#292d42}
   .footer{flex-wrap:wrap;justify-content:flex-start;gap:10px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* Restore the original portrait card and two-column hero, with the TCM palette. */
+.hero{padding:64px 0 72px}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:clamp(24px,5vw,60px)}
+.hero-copy{width:100%;min-width:0;text-align:left;background:rgba(56,61,89,.86);padding:clamp(22px,3vw,36px);border:1px solid #a7a7c466}
+.hero .eyebrow,.actions,.hero-note{justify-content:flex-start}
+.hero h1{font-size:clamp(2rem,4.1vw,3.8rem);line-height:1.15}
+.hero .lead{margin:0 0 22px;max-width:580px}
+.hero-photo{position:relative;width:100%;min-width:0;padding:12px 16px 26px 12px}
+.photo-panel{background:#e9e6f0;border-radius:170px 170px 16px 16px;overflow:hidden;max-width:460px;margin-left:auto;box-shadow:16px 16px 0 #69688c}
+.photo-panel img{width:100%;height:auto;aspect-ratio:1/1.05;object-fit:cover;object-position:center;border:0;border-radius:0;box-shadow:none}
+.photo-caption{padding:16px 24px 21px;background:var(--primary);color:#fff}
+.photo-caption span{display:block;font-weight:700;font-size:clamp(.85rem,1.6vw,1.05rem)}
+.photo-caption small{color:#e1dfed;font-size:.78rem}
+.hero-photo .award{position:absolute;right:0;top:32px;background:var(--paper);padding:13px 15px;box-shadow:0 8px 32px #22253633;border:1px solid var(--line);border-radius:12px;margin:0;color:var(--ink);gap:10px;max-width:85%}
+.hero-photo .award-star{color:var(--accent);font-size:26px}
+.hero-photo .award small{color:var(--muted)}
+.skills-groups{display:grid;gap:24px}
+.skill-group h3{font-size:1rem;letter-spacing:-.02em;margin:0 0 10px;color:var(--primary)}
+.skill-group .skill-grid{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+.skill-mark{height:38px;width:38px;display:grid;place-items:center;background:#e0deec;border-radius:8px;color:var(--primary);font-size:.72rem;font-weight:700}
+.skill-tile{min-height:91px}
+@media(max-width:950px){.hero{padding:44px 0 55px}.hero-inner{gap:28px}.hero-copy{padding:22px 18px}.hero-photo{padding-right:12px}.hero-photo .award{padding:9px 11px;right:0}}
+@media(max-width:670px){.hero{padding:32px 0 44px}.hero-inner{display:flex;flex-direction:column;align-items:stretch;gap:28px}.hero-copy{padding:20px 16px}.hero h1{font-size:clamp(1.8rem,8vw,2.65rem)}.hero-photo{width:90%;max-width:360px;margin:auto;padding:0 14px 12px 0}.photo-panel{border-radius:100px 100px 13px 13px;box-shadow:10px 10px 0 #69688c}.photo-caption{padding:14px 16px}.hero-photo .award{top:22px;right:-2px;font-size:.76rem}.skill-group .skill-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.skills-groups{gap:20px}}
