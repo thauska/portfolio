@@ -1,4 +1,10 @@
-# Portfólio — Thayana Corrêa Mamoré
+# Portfolio — Thayana Corrêa Mamoré
+
+Personal portfolio of Thayana Corrêa Mamoré, a software engineer, project coordinator, and technology community leader based in the Brazilian Amazon. Explore my software projects, open-source contributions, technical talks, professional journey, and community initiatives.
+
+**[Visit my portfolio →](https://thauska.github.io/portfolio/)**
+
+---
 
 Site pessoal em português, responsivo e acessível, com projetos selecionados e evidências públicas, incluindo autoria, coautoria e contribuições.
 
