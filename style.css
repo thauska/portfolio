@@ -222,36 +222,3 @@ footer{background:#292d42}
 .hero-photo .award-star{font-size:18px;line-height:1}
 .hero-photo .award small{font-size:.62rem}
 @media(max-width:670px){.hero-photo .award{top:-10px;right:0;padding:5px 8px;font-size:.68rem}.hero-photo .award-star{font-size:16px}.hero-photo .award small{font-size:.59rem}}
-
-/* Reprograma: evidências e impacto social */
-.rp-card{--rp-purple:#77438f;--rp-pale:#f4eaf8;margin-top:36px;padding:clamp(20px,4vw,36px);border-radius:12px;background:#fff;color:var(--ink);box-shadow:0 10px 30px #1d22302b}
-.rp-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:14px}
-.rp-period{font-size:.78rem;font-weight:600;color:var(--rp-purple);margin:0 0 6px}
-.rp-card h3{font-size:clamp(1.6rem,4vw,2.2rem);color:var(--rp-purple);margin:0}
-.rp-subtitle{font-weight:600;margin:5px 0 0}
-.rp-link,.rp-sources a{color:var(--rp-purple);font-size:.82rem;text-decoration:underline;text-underline-offset:4px;font-weight:600}
-.rp-intro{margin:20px 0;max-width:80ch}
-.rp-roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 28px}
-.rp-roles div{background:var(--rp-pale);border-left:3px solid var(--rp-purple);padding:14px;border-radius:5px;display:grid;gap:8px}
-.rp-roles strong{color:var(--rp-purple);font-size:.91rem}
-.rp-roles span{font-size:.83rem;line-height:1.6}
-.rp-gallery-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
-.rp-gallery-heading h4{font-size:1.12rem;margin:0}.rp-gallery-heading span{font-size:.75rem;color:var(--muted)}
-.rp-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.rp-evidence{display:flex;flex-direction:column;text-align:left;min-width:0;background:white;color:var(--ink);border:1px solid #ded1e5;border-radius:8px;overflow:hidden;font:inherit;padding:0;cursor:zoom-in;transition:box-shadow .2s,border-color .2s}
-.rp-evidence:hover,.rp-evidence:focus-visible{border-color:var(--rp-purple);box-shadow:0 4px 12px #77438f25}
-.rp-evidence img{width:100%;aspect-ratio:1.45;object-fit:contain;background:var(--rp-pale);display:block}
-.rp-evidence-label{display:grid;gap:4px;padding:10px;line-height:1.4}
-.rp-evidence-label strong{font-size:.77rem;overflow-wrap:anywhere}
-.rp-evidence-label small{font-size:.68rem;color:var(--muted)}
-.rp-sources{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:22px}
-.rp-lightbox{border:0;border-radius:12px;background:white;color:var(--ink);padding:20px;width:min(96vw,1050px);max-width:96vw;max-height:94dvh;overflow:auto}
-.rp-lightbox::backdrop{background:#171524df}.rp-lightbox-header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
-.rp-lightbox-header h3{margin:0;color:#77438f;font-size:1.12rem}.rp-lightbox-header p{font-size:.8rem;margin:4px 0 12px}
-.rp-lightbox button{display:grid;place-items:center;border-radius:50%;background:#77438f;color:#fff;border:0;cursor:pointer;flex-shrink:0;width:42px;height:42px;font-size:27px;line-height:1}
-.rp-lightbox-stage{display:grid;grid-template-columns:42px minmax(0,1fr) 42px;align-items:center;gap:12px}
-.rp-lightbox-stage img{width:100%;height:auto;max-height:70dvh;object-fit:contain;background:#f4eaf8;border-radius:5px}
-.rp-count{text-align:center;font-size:.8rem;margin:10px 0 0}
-@media(max-width:850px){.rp-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.rp-roles{grid-template-columns:1fr}}
-@media(max-width:670px){.rp-gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 10px;gap:10px}.rp-evidence{flex:0 0 76%;scroll-snap-align:start}.rp-card{padding:20px 16px}.rp-lightbox{padding:12px}.rp-lightbox-stage{grid-template-columns:34px minmax(0,1fr) 34px;gap:6px}.rp-lightbox button{width:34px;height:34px}.rp-lightbox-stage img{max-height:66dvh}}
-@media(prefers-reduced-motion:reduce){.rp-evidence{transition:none}}
